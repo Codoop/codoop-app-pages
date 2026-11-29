@@ -8,10 +8,15 @@
 | --- | --- | --- |
 | Apple App Store | [codoop-app-store-assets](.agents/skills/codoop-app-store-assets/SKILL.md) | App Store 截图、产品页横幅和搜索结果图 |
 | 小米应用商店 | [codoop-xiaomi-store-assets](.agents/skills/codoop-xiaomi-store-assets/SKILL.md) | 手机应用介绍截图和应用品牌展示图 |
+| 华为应用市场 | [codoop-huawei-store-assets](.agents/skills/codoop-huawei-store-assets/SKILL.md) | 手机应用介绍截图 |
 
 ## 小米应用商店素材
 
 提供真实 Android 截图和应用图标。手机介绍截图按应用方向制作 1080 × 1920 竖图或 1920 × 1080 横图。应用品牌展示图使用独立的 1080 × 480 画布，是否提交以开发者后台为准。查看[小米素材规范](.agents/skills/codoop-xiaomi-store-assets/references/xiaomi.md)、[评审模板](.agents/skills/codoop-xiaomi-store-assets/assets/review.html)和 [Xiaomi 15 外壳预览](.agents/skills/codoop-xiaomi-store-assets/assets/xiaomi-frame.html)。
+
+## 华为应用市场素材
+
+支持 450 × 800 竖版 PNG 和 800 × 450 横版 PNG、JPG 或 JPEG。查看[评审模板](.agents/skills/codoop-huawei-store-assets/assets/review.html)和 [HUAWEI Pura 70 外框预览](.agents/skills/codoop-huawei-store-assets/assets/pura70-frame.html)。
 
 ## 从 App 截图到 Apple App Store 素材
 
@@ -51,6 +56,9 @@ npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-app-sto
 
 # 小米应用商店
 npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-xiaomi-store-assets
+
+# 华为应用市场
+npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-huawei-store-assets
 ```
 
 远程命令从 GitHub 上已发布的仓库版本安装。使用本地检出中的更新时，按下文从本地路径安装。CLI 会提示选择客户端，默认安装到当前项目。可用 `-a codex` 指定 Codex，或用 `-g` 安装到用户目录。可先运行 `npx skills add https://github.com/Codoop/codoop-app-pages --list` 查看可安装的技能。Node.js 版本要求、客户端支持和参数详见 [Skills CLI 文档](https://github.com/vercel-labs/skills)。
@@ -63,7 +71,7 @@ npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-xiaomi-
 
 | 客户端 | 项目技能目录 | 调用方式 |
 | --- | --- | --- |
-| Codex | `.agents/skills/<skill-name>/` | 用 `$codoop-app-store-assets` / `$codoop-xiaomi-store-assets` 或按名称调用。 |
+| Codex | `.agents/skills/<skill-name>/` | 用 `$codoop-app-store-assets` / `$codoop-xiaomi-store-assets` / `$codoop-huawei-store-assets` 或按名称调用。 |
 | Claude Code | `.claude/skills/<skill-name>/` | 按名称或通过技能命令调用。本仓库用符号链接指向技能目录，系统不支持符号链接时直接复制。 |
 | Qwen Code | `.agents/skills/<skill-name>/` 或 `.qwen/skills/<skill-name>/` | 用 `/<skill-name>` 或按名称调用，可通过 `/skills` 查看。 |
 | Google Antigravity App、CLI 或 IDE | `.agents/skills/<skill-name>/` | 按名称调用，App 和 CLI 也支持文档所述的斜杠调用方式。 |

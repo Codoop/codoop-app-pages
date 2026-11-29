@@ -8,10 +8,15 @@ Create store artwork from real app screenshots. Choose the skill for your target
 | --- | --- | --- |
 | Apple App Store | [codoop-app-store-assets](.agents/skills/codoop-app-store-assets/SKILL.md) | App Store screenshots, Product Page Header, and Search Results artwork |
 | Xiaomi App Store | [codoop-xiaomi-store-assets](.agents/skills/codoop-xiaomi-store-assets/SKILL.md) | Phone listing screenshots and app brand display artwork |
+| Huawei AppGallery | [codoop-huawei-store-assets](.agents/skills/codoop-huawei-store-assets/SKILL.md) | Phone listing screenshots |
 
 ## Xiaomi App Store artwork
 
 Provide real Android screenshots and the app icon. Phone listing screenshots use 1080 × 1920 for portrait or 1920 × 1080 for landscape, according to the app's orientation. Brand display artwork uses a separate 1080 × 480 canvas. Check the developer console for whether to submit it. See the [Xiaomi requirements](.agents/skills/codoop-xiaomi-store-assets/references/xiaomi.md), [review template](.agents/skills/codoop-xiaomi-store-assets/assets/review.html), and [Xiaomi 15 frame preview](.agents/skills/codoop-xiaomi-store-assets/assets/xiaomi-frame.html).
+
+## Huawei AppGallery artwork
+
+Create 450 × 800 portrait PNGs or 800 × 450 landscape PNG, JPG, or JPEG files. See the [review template](.agents/skills/codoop-huawei-store-assets/assets/review.html) and [HUAWEI Pura 70 frame preview](.agents/skills/codoop-huawei-store-assets/assets/pura70-frame.html).
 
 ## From app screenshots to Apple App Store artwork
 
@@ -51,6 +56,9 @@ npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-app-sto
 
 # Xiaomi App Store
 npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-xiaomi-store-assets
+
+# Huawei AppGallery
+npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-huawei-store-assets
 ```
 
 The remote commands install from GitHub. To use changes from your checkout, install from a local path as shown below. The CLI prompts for supported agents and installs to the current project by default. Node.js 22.20 or newer is required by the current CLI. Use `-a codex` to select Codex, or `-g` for a user-wide installation. Inspect available skills first with `npx skills add https://github.com/Codoop/codoop-app-pages --list`. See the [Skills CLI](https://github.com/vercel-labs/skills) for current agent support and options.
@@ -63,7 +71,7 @@ Copy the **entire directory** for the chosen skill, including its templates, fra
 
 | Client | Project skill destination | Notes |
 | --- | --- | --- |
-| Codex | `.agents/skills/<skill-name>/` | Use `$codoop-app-store-assets` / `$codoop-xiaomi-store-assets` or ask by name. |
+| Codex | `.agents/skills/<skill-name>/` | Use `$codoop-app-store-assets` / `$codoop-xiaomi-store-assets` / `$codoop-huawei-store-assets` or ask by name. |
 | Claude Code | `.claude/skills/<skill-name>/` | Ask by name or use the skill command. This repository's Claude link points to the canonical copy; copy the directory on systems without symlink support. |
 | Qwen Code | `.agents/skills/<skill-name>/` or `.qwen/skills/<skill-name>/` | Use `/<skill-name>` or ask by name; check `/skills`. |
 | Google Antigravity App, CLI or IDE | `.agents/skills/<skill-name>/` | Ask by name; the App and CLI also document slash invocation. |
