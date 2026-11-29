@@ -18,7 +18,7 @@
 ## 应用介绍截图
 
 - 用真实 Android 截图，按应用实际使用方向选择画布。优先把代表核心功能的截图排在首张。少于 4 张不同截图时，继续预览已有素材，并指出正式提交所缺的截图数量。
-- 使用设备外观时，默认套用 [Xiaomi 15 外壳](../assets/xiaomi-frame.html)及其 [CSS](../assets/xiaomi-frame.css)，结构为 `.xiaomi > .xiaomi-screen > img`。外壳是按小米官方外观和参数绘制的近似件。保留真实 UI 和截图比例，检查黑边、截断和状态栏无关应用图标。若比例明显不匹配，换用适配该截图的小米机型框、补拍适配截图，或采用无框排版。默认关闭打孔，只有源图没有打孔且该位置避开状态栏文字和内容时才加 `.xiaomi--camera`。
+- 带手机外框的竖版截图须套用 [Xiaomi 15 外壳](../assets/xiaomi-frame.html)及其 [CSS](../assets/xiaomi-frame.css)，结构为 `.xiaomi > .xiaomi-screen > img`。外壳是按小米官方外观和参数绘制的近似件。保留真实 UI 和截图比例，检查黑边、截断和状态栏无关应用图标。若比例明显不匹配，优先补拍适配 Xiaomi 15 外框的截图。若考虑采用无框排版，先与用户确认设计调整。默认关闭打孔，只有源图没有打孔且该位置避开状态栏文字和内容时才加 `.xiaomi--camera`。
 - 遵循[应用审核规范](https://dev.mi.com/docs/appsmarket/auditing%26evaluation/auditing_criterion/)及更新指南，检查画面无其他商店标识、iOS 界面或其他品牌手机外观。需要实物素材时，可查阅[小米官方外观素材](https://dev.mi.com/docs/appsmarket/technical_docs/device_materials/)。
 
 ## 应用品牌展示图
