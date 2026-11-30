@@ -9,6 +9,7 @@ Create store artwork from real app screenshots. Choose the skill for your target
 | Apple App Store | [codoop-app-store-assets](.agents/skills/codoop-app-store-assets/SKILL.md) | App Store screenshots, Product Page Header, and Search Results artwork |
 | Xiaomi App Store | [codoop-xiaomi-store-assets](.agents/skills/codoop-xiaomi-store-assets/SKILL.md) | Phone listing screenshots and app brand display artwork |
 | Huawei AppGallery | [codoop-huawei-store-assets](.agents/skills/codoop-huawei-store-assets/SKILL.md) | Phone listing screenshots |
+| OPPO Software Store | [codoop-oppo-store-assets](.agents/skills/codoop-oppo-store-assets/SKILL.md) | Phone listing screenshots |
 
 ## Xiaomi App Store artwork
 
@@ -59,6 +60,9 @@ npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-xiaomi-
 
 # Huawei AppGallery
 npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-huawei-store-assets
+
+# OPPO Software Store
+npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-oppo-store-assets
 ```
 
 The remote commands install from GitHub. To use changes from your checkout, install from a local path as shown below. The CLI prompts for supported agents and installs to the current project by default. Node.js 22.20 or newer is required by the current CLI. Use `-a codex` to select Codex, or `-g` for a user-wide installation. Inspect available skills first with `npx skills add https://github.com/Codoop/codoop-app-pages --list`. See the [Skills CLI](https://github.com/vercel-labs/skills) for current agent support and options.

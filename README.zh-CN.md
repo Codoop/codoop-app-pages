@@ -9,6 +9,7 @@
 | Apple App Store | [codoop-app-store-assets](.agents/skills/codoop-app-store-assets/SKILL.md) | App Store 截图、产品页横幅和搜索结果图 |
 | 小米应用商店 | [codoop-xiaomi-store-assets](.agents/skills/codoop-xiaomi-store-assets/SKILL.md) | 手机应用介绍截图和应用品牌展示图 |
 | 华为应用市场 | [codoop-huawei-store-assets](.agents/skills/codoop-huawei-store-assets/SKILL.md) | 手机应用介绍截图 |
+| OPPO 软件商店 | [codoop-oppo-store-assets](.agents/skills/codoop-oppo-store-assets/SKILL.md) | 手机应用介绍截图 |
 
 ## 小米应用商店素材
 
@@ -59,6 +60,9 @@ npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-xiaomi-
 
 # 华为应用市场
 npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-huawei-store-assets
+
+# OPPO 软件商店
+npx skills add https://github.com/Codoop/codoop-app-pages --skill codoop-oppo-store-assets
 ```
 
 远程命令从 GitHub 上已发布的仓库版本安装。使用本地检出中的更新时，按下文从本地路径安装。CLI 会提示选择客户端，默认安装到当前项目。可用 `-a codex` 指定 Codex，或用 `-g` 安装到用户目录。可先运行 `npx skills add https://github.com/Codoop/codoop-app-pages --list` 查看可安装的技能。Node.js 版本要求、客户端支持和参数详见 [Skills CLI 文档](https://github.com/vercel-labs/skills)。
