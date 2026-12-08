@@ -1,0 +1,75 @@
+/* Silver iPad Pro 13-inch (M4), front elevation.
+   Body: 215.5 × 281.6 mm. Display: 2064 × 2752 at 264 ppi.
+   https://support.apple.com/en-ie/119891 */
+.ipad {
+  position: relative;
+  container-type: inline-size;
+  box-sizing: border-box;
+  aspect-ratio: 215.5 / 281.6;
+  border-radius: 4.8% / 3.67%;
+  background: linear-gradient(145deg, #b7b8ba, #f1f1f2 24%, #88898b 65%, #d6d7d9);
+  box-shadow: 0 2px 3px #15151830, 0 12px 25px -9px #15151845;
+}
+.ipad--landscape {
+  aspect-ratio: 281.6 / 215.5;
+  border-radius: 3.67% / 4.8%;
+}
+.ipad-screen {
+  position: absolute;
+  inset: .46cqw;
+  border-radius: 4.4cqw;
+  background: #09090b;
+  display: grid;
+  place-items: center;
+}
+.ipad-screen > img {
+  display: block;
+  width: 92.99%;
+  height: 94.64%;
+  object-fit: contain;
+  border-radius: 1.8cqw;
+}
+.ipad--landscape .ipad-screen {
+  inset: .35cqw;
+  border-radius: 3.37cqw;
+}
+.ipad--landscape .ipad-screen > img {
+  width: 94.64%;
+  height: 92.99%;
+  border-radius: 1.38cqw;
+}
+/* Lens centered in the long bezel. */
+.ipad::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 98.05%;
+  width: 1.08cqw;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #495268, #1b2130 32%, #101116 65%, #252528);
+}
+.ipad--landscape::after {
+  top: 1.95%;
+  left: 50%;
+  width: .83cqw;
+}
+/* Thin profiles of the top button and paired volume buttons. */
+.ipad::before {
+  content: "";
+  position: absolute;
+  inset: -.48cqw -.48cqw 0 0;
+  pointer-events: none;
+  background:
+    linear-gradient(#8b8c8e, #bfc0c2) 90% 0 / 5.3% .48cqw no-repeat,
+    linear-gradient(to right, #aaa, #858688) right 7% / .48cqw 3.6% no-repeat,
+    linear-gradient(to right, #aaa, #858688) right 11.4% / .48cqw 3.6% no-repeat;
+}
+.ipad--landscape::before {
+  inset: -.37cqw 0 0 -.37cqw;
+  background:
+    linear-gradient(to right, #888, #bbb) left 10% / .37cqw 5.3% no-repeat,
+    linear-gradient(#888, #bbb) 7% top / 3.6% .37cqw no-repeat,
+    linear-gradient(#888, #bbb) 11.4% top / 3.6% .37cqw no-repeat;
+}

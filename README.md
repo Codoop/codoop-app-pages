@@ -33,6 +33,12 @@ The local HTML review shows the artwork together and lets you filter, zoom, and 
 
 ![HTML review showing the portrait, Header, and Search Results canvases with filters and zoom controls](docs/images/review.webp)
 
+### iPad product-page screenshots
+
+Supply a real iPad capture in its original orientation. Framed compositions use the same tablet frame in the HTML review and PNG export. After downloading the skill, open the [iPad frame example](.agents/skills/codoop-app-store-assets/assets/ipad-frame.html) and select a local screenshot to try it.
+
+Apps that support iPad need at least one static screenshot for the 13-inch slot. Choose 2048 × 2732 or 2064 × 2752 pixels for portrait PNGs, or 2732 × 2048 or 2752 × 2064 for landscape. An optional App preview is a 15–30 second video at 1200 × 1600 in portrait or 1600 × 1200 in landscape. [Apple screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) · [App preview specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications/)
+
 ### Landscape examples
 
 Header and Search Results each support **one to three screenshots**. You can choose which screenshots to use, or let the skill select a set based on what each placement needs to show. These examples use one screenshot per placement to keep the focus timer prominent.
@@ -71,7 +77,7 @@ For local development, `npx skills add /path/to/codoop-app-pages --skill codoop-
 
 ## Install and use
 
-Copy the **entire directory** for the chosen skill, including its templates, frame stylesheet, and any reference files. The destinations below are relative to your app project root.
+Copy the **entire directory** for the chosen skill, including its templates, frame stylesheets, and any reference files. The destinations below are relative to your app project root.
 
 | Client | Project skill destination | Notes |
 | --- | --- | --- |

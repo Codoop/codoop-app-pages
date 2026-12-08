@@ -1,6 +1,6 @@
 ---
 name: codoop-app-store-assets
-description: Create and revise App Store screenshot and creative asset designs from real app screenshots, with an HTML review before PNG export.
+description: Create and revise App Store screenshot and creative asset designs from real iPhone and iPad screenshots, with an HTML review before PNG export.
 ---
 
 # App Store assets
@@ -21,7 +21,20 @@ Develop a visual direction appropriate to the product, audience and screenshots.
 
 Before design and again before export, check Apple's current [screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) and [creative asset specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications/). Record date and sources, and select sizes and formats for the supported devices, orientations, regions and placements. Do not assume source image dimensions are upload specifications. If current requirements cannot be verified, say so and do not claim upload readiness. Ask for real screenshots for required devices that cannot be represented faithfully. Preserve aspect ratios; never fabricate UI.
 
-Consult `assets/review.html` as one illustrative case and copy it into the user's project as a starting point for the review. Copy its companion stylesheet `assets/iphone-frame.css` beside it. Adapt the example palette, typography, copy, dimensions and layout to the project. Create the actual canvas markup and CSS around the project's own visual direction and each placement's content; freely replace the example's layout and rendering code. Retain or rebuild the review interactions and use the same canvases for export. Use local assets and preserve originals. By default prepare one portrait design per supplied screenshot and two distinct landscape designs for Header and Search Results. Combine related screenshots when useful and disclose resulting count changes or missing device screenshots. Check the current per-device screenshot limit and discuss selection if exceeded. Use the current official placement specifications and templates, not example dimensions, including safe areas and device-specific cropping. Keep marketing recommendations distinct from Apple requirements.
+Consult `assets/review.html` as one illustrative case and copy it into the user's project as a starting point for the review. Copy its companion stylesheet `assets/iphone-frame.css` beside it. Adapt the example palette, typography, copy, dimensions and layout to the project. Create the actual canvas markup and CSS around the project's own visual direction and each placement's content; freely replace the example's layout and rendering code. Retain or rebuild the review interactions and use the same canvases for export. Use local assets and preserve originals. By default prepare one design per supplied screenshot (portrait by default for iPhone, source orientation for iPad) and two distinct landscape designs for Header and Search Results. Combine related screenshots when useful and disclose resulting count changes or missing device screenshots. Check the current per-device screenshot limit and discuss selection if exceeded. Use the current official placement specifications and templates, not example dimensions, including safe areas and device-specific cropping. Keep marketing recommendations distinct from Apple requirements.
+
+## iPad product page
+
+For an app that supports iPad, prepare at least one static screenshot for the 13-inch display slot. Use a real iPad capture and compose around its tablet layout and orientation. For framed artwork, copy and link `assets/ipad-frame.css` beside the review and use `.ipad > .ipad-screen > img` with a real capture. The frame approximates the silver 13-inch iPad Pro (M4). Set its width and add `.ipad--landscape` for a landscape capture. Match the frame to the actual model when known. Use this same frame on the export canvas. Open `assets/ipad-frame.html` to try a local screenshot. Show the capture directly when a frameless design is requested. Set the HTML review and PNG export canvas to the same accepted size. A landscape iPad screenshot is a product-page image with its own canvas, independent of Header and Search Results artwork.
+
+For the 12.9-inch or 13-inch upload slot, choose one size per asset from the matching column (width × height in pixels). Recheck the linked specifications before export.
+
+| Asset | Portrait | Landscape |
+| --- | --- | --- |
+| [Screenshot](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) | 2048 × 2732 or 2064 × 2752 | 2732 × 2048 or 2752 × 2064 |
+| [App preview](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications/) | 1200 × 1600 | 1600 × 1200 |
+
+An App preview is an optional 15–30 second video showing the app in use. When requested, use actual iPad screen footage and check the video export against Apple's preview specifications. The local HTML review is for approving screenshot designs.
 
 ## iPhone frames and landscape composition
 

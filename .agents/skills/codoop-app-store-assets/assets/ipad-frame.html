@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>13 英寸 iPad Pro 外框预览</title>
+  <link rel="stylesheet" href="ipad-frame.css">
+  <style>
+    body { margin: 0; padding: 24px; background: #edecea; color: #262523; font: 16px system-ui, sans-serif; }
+    main { display: grid; justify-items: center; gap: 20px; }
+    h1 { font-size: 20px; }
+    .ipad { width: min(100%, 64vh, 600px); }
+    .ipad.ipad--landscape { width: min(100%, 100vh, 800px); }
+    .ipad-screen > img { background: #374150; }
+    .ipad-screen > img:not([src]) { background: radial-gradient(ellipse at 10% 110%, #99c7dc, transparent 65%), radial-gradient(ellipse at 100% 0%, #e9e5f1, transparent 55%), #78889f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>13 英寸 iPad Pro 外框预览</h1>
+    <label>外框方向 <select id="orientation"><option value="portrait">竖屏</option><option value="landscape">横屏</option></select></label>
+    <label>载入横屏或竖屏截图 <input type="file" accept="image/*"></label>
+    <div class="ipad"><div class="ipad-screen"><img alt=""></div></div>
+    <span role="status"></span>
+  </main>
+  <script>
+    const screenImage = document.querySelector('.ipad-screen img');
+    const frame = document.querySelector('.ipad');
+    const status = document.querySelector('[role="status"]');
+    const orientation = document.querySelector('#orientation');
+    function updateFrame() {
+      frame.classList.toggle('ipad--landscape', orientation.value === 'landscape');
+    }
+    orientation.addEventListener('change', updateFrame);
+    let currentUrl;
+    document.querySelector('input').addEventListener('change', event => {
+      const file = event.target.files[0];
+      if (!file) return;
+      if (currentUrl) URL.revokeObjectURL(currentUrl);
+      currentUrl = URL.createObjectURL(file);
+      screenImage.src = currentUrl;
+    });
+    screenImage.onload = () => {
+      orientation.value = screenImage.naturalWidth > screenImage.naturalHeight ? 'landscape' : 'portrait';
+      updateFrame();
+      screenImage.alt = '本地 iPad 截图';
+      status.textContent = screenImage.naturalWidth + ' × ' + screenImage.naturalHeight + ' px';
+    };
+    screenImage.onerror = () => {
+      screenImage.removeAttribute('src');
+      screenImage.alt = '';
+      status.textContent = '无法读取图片，请重新选择。';
+    };
+  </script>
+</body>
+</html>

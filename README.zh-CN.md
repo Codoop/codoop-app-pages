@@ -33,6 +33,12 @@ HTML 评审页支持总览、筛选、缩放和逐张查看原尺寸画布。你
 
 ![HTML 评审页展示竖版、产品页横幅和搜索结果图，以及筛选和缩放控件](docs/images/review.webp)
 
+### iPad 商店截屏
+
+提供真实的 iPad 截图，保留其横屏或竖屏布局。需要设备外框时，评审和 PNG 导出共用同一样式。下载后打开 [iPad 外框示例](.agents/skills/codoop-app-store-assets/assets/ipad-frame.html)，选择本地截图即可查看效果。
+
+支持 iPad 的 App 至少需要一张 13 英寸栏位的静态截屏。竖屏 PNG 可选 2048 × 2732 或 2064 × 2752 像素，横屏可选 2732 × 2048 或 2752 × 2064 像素。App 预览是可选的 15–30 秒操作视频，竖屏为 1200 × 1600，横屏为 1600 × 1200。[Apple 截屏规格](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) · [App 预览规格](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications/)
+
 ### 横版示例
 
 产品页横幅（Header）和搜索结果图（Search Results）各可放 **1–3 张截图**。你可以指定每张图用哪些截图，也可以让技能根据版位和截图内容分别规划。下面两张示例各用一张截图，突出专注计时器。
